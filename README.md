@@ -31,13 +31,17 @@ I hold a BSc in Pharmacy (PUCRS) and an MSc in Health Information Technology and
 - 🌎 **Population genomics:** genetic diversity of admixed and underrepresented populations, such as Brazilians
 - 🌀 **Molecular docking and molecular dynamics:** protein–ligand interactions
 - 🔗 **Multi-omics integration:** linking genomic, transcriptomic and structural data
-- 📊 **Health data science:** analysis of public health and genomic datasets
+- 💉 **Pharmacovigilance:** data mining of adverse drug event databases
+- 📊 **Health data science:** analysis of public health (SUS/DATASUS) and genomic datasets
 
 ## 📂 Featured projects
 
 | Repository | Description |
 |---|---|
 | lrrk2-abraom-variantes *(coming soon)* | Annotation of LRRK2 missense variants from Brazilian genomes (ABraOM) and comparison with global population data (gnomAD) |
+| [pharmacovigilance-scoping-review](https://github.com/carolinajacoby/pharmacovigilance-scoping-review) | Data, scripts and documentation of the scoping review "Data mining applications in pharmacovigilance databases" |
+| [clusterizacao_vigimed](https://github.com/carolinajacoby/clusterizacao_vigimed) | Clustering analysis of adverse drug event reports from VigiMed, the Brazilian pharmacovigilance system (ANVISA) |
+| [sia-sus](https://github.com/carolinajacoby/sia-sus) | Processing and analysis of outpatient care data from the Brazilian public health system (SIA/SUS) |
 | [ambulatoriostrans_datasus](https://github.com/carolinajacoby/ambulatoriostrans_datasus) | Analysis of DATASUS data from transgender health outpatient clinics in Rio Grande do Sul |
 
 ## 🛠 Tools
