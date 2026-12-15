@@ -1,8 +1,9 @@
-<h1 align="center">Ana Carolina Jacoby</h1>
+<p align="center">
+  <img src="banner.png" alt="Ana Carolina Jacoby · Pharmacogenetics · Structural Bioinformatics · Parkinson's Disease" width="100%">
+</p>
 
 <p align="center">
-  <b>Pharmacogenetics · Structural Bioinformatics · Parkinson's Disease</b><br>
-  PhD Student in Bioinformatics, USP · FAPESP Fellow · LIBNM / Ferreira Lab (IQ-USP)
+  <code>PhD Student in Bioinformatics | USP</code>
 </p>
 
 <p align="center">
